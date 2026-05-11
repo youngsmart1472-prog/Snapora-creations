@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Snapora Creations — Premium Photography Studio</title>
+<meta name="description" content="Snapora Creations — premium photography studio capturing weddings, portraits, fashion, events and commercial stories with cinematic creativity." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader" class="loader">
+  <div class="loader-ring"></div>
+  <div class="loader-text">Snapora <span>Creations</span></div>
+</div>
+
+<!-- NAVBAR -->
+<header id="navbar" class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="white" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+      </span>
+      <span class="logo-text">Snapora <em>Creations</em></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="booking.html">Booking</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="booking.html" class="btn btn-primary nav-cta">
+      <span>Book a Session</span>
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-bg">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="particles" id="particles"></div>
+    <div class="ring ring-a"></div>
+    <div class="ring ring-b"></div>
+    <svg class="float-icon icon-aperture" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M14.31 8L20.05 17.94M9.69 8h11.48M7.38 12l5.74-9.94M9.69 16L3.95 6.06M14.31 16H2.83M16.62 12l-5.74 9.94"/></svg>
+    <svg class="float-icon icon-film" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="2.18"/><path d="M7 2v20M17 2v20M2 12h20M2 7h5M2 17h5M17 17h5M17 7h5"/></svg>
+  </div>
+
+  <div class="container hero-grid">
+    <div class="hero-copy reveal">
+      <div class="badge"><span class="dot"></span> Premium Photography Studio</div>
+      <h1 class="display">
+        Capturing <em class="text-gradient">Timeless</em> Moments Creatively
+      </h1>
+      <p class="lead">
+        Professional photography and creative storytelling for brands, events,
+        portraits and unforgettable memories.
+      </p>
+      <div class="cta-row">
+        <a href="booking.html" class="btn btn-primary btn-lg">
+          Book Appointment
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="portfolio.html" class="btn btn-glass btn-lg">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          View Portfolio
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>500+</strong><span>Clients</span></div>
+        <div><strong>1.2K+</strong><span>Shoots</span></div>
+        <div><strong>5★</strong><span>Rated</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="orbit orbit-1"></div>
+      <div class="orbit orbit-2"></div>
+      <div class="visual-glow"></div>
+      <img src="assets/hero-camera.png" alt="Premium camera" class="float-camera" />
+    </div>
+  </div>
+
+  <div class="scroll-cue"><span>SCROLL</span><i></i></div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Featured Work</span>
+      <h2>A Curated <em class="text-gradient">Portfolio</em></h2>
+      <p>Explore moments crafted with intention, light and emotion.</p>
+    </div>
+
+    <div class="filters reveal" id="filters">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="weddings">Weddings</button>
+      <button class="filter" data-filter="portraits">Portraits</button>
+      <button class="filter" data-filter="fashion">Fashion</button>
+      <button class="filter" data-filter="events">Events</button>
+      <button class="filter" data-filter="commercial">Commercial</button>
+    </div>
+
+    <div class="masonry" id="masonry">
+      <figure class="m-item tall" data-cat="weddings"><img src="assets/gallery-wedding-1.jpg" alt="Wedding"><figcaption>Wedding · Golden Hour</figcaption></figure>
+      <figure class="m-item" data-cat="portraits"><img src="assets/gallery-portrait-1.jpg" alt="Portrait"><figcaption>Portrait · Studio</figcaption></figure>
+      <figure class="m-item tall" data-cat="fashion"><img src="assets/gallery-fashion-1.jpg" alt="Fashion"><figcaption>Fashion · Editorial</figcaption></figure>
+      <figure class="m-item wide" data-cat="events"><img src="assets/gallery-event-1.jpg" alt="Event"><figcaption>Event · Live Stage</figcaption></figure>
+      <figure class="m-item" data-cat="commercial"><img src="assets/gallery-commercial-1.jpg" alt="Commercial"><figcaption>Commercial · Product</figcaption></figure>
+      <figure class="m-item tall" data-cat="weddings"><img src="assets/gallery-wedding-2.jpg" alt="Wedding"><figcaption>Wedding · Bridal</figcaption></figure>
+      <figure class="m-item" data-cat="portraits"><img src="assets/gallery-portrait-2.jpg" alt="Portrait"><figcaption>Portrait · Mono</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section section-alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">What We Offer</span>
+      <h2>Signature <em class="text-gradient">Services</em></h2>
+      <p>From intimate portraits to large-scale productions, crafted end-to-end.</p>
+    </div>
+
+    <div class="services-grid">
+      <article class="service-card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+        <h3>Wedding Photography</h3>
+        <p>Cinematic storytelling of your most precious day, captured with elegance.</p>
+      </article>
+      <article class="service-card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <h3>Studio Portraits</h3>
+        <p>Refined personal and corporate portraits crafted with controlled lighting.</p>
+      </article>
+      <article class="service-card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 11-8 0"/></svg></div>
+        <h3>Fashion Shoots</h3>
+        <p>Editorial campaigns and lookbooks with a modern, magazine-grade finish.</p>
+      </article>
+      <article class="service-card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+        <h3>Event Coverage</h3>
+        <p>Conferences, launches and celebrations documented with energy and clarity.</p>
+      </article>
+      <article class="service-card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg></div>
+        <h3>Product Photography</h3>
+        <p>Crisp, conversion-ready imagery that elevates your brand catalog.</p>
+      </article>
+      <article class="service-card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
+        <h3>Videography</h3>
+        <p>Cinematic films and brand reels — story-driven, color-graded, unforgettable.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="container about-grid">
+    <div class="about-image reveal">
+      <img src="assets/about-studio.jpg" alt="Inside the studio" />
+      <div class="about-badge glass">
+        <strong>5+</strong>
+        <span>Years of Craft</span>
+      </div>
+    </div>
+    <div class="about-copy reveal">
+      <span class="eyebrow">About the Studio</span>
+      <h2>Where light meets <em class="text-gradient">story</em>.</h2>
+      <p>
+        Snapora Creations is a boutique photography studio dedicated to capturing
+        timeless moments with cinematic flair. We blend craft, technology and
+        storytelling to deliver imagery that feels personal — and lasts forever.
+      </p>
+      <div class="counters">
+        <div class="counter"><strong data-count="500">0</strong><span>Happy Clients</span></div>
+        <div class="counter"><strong data-count="1200">0</strong><span>Photoshoots</span></div>
+        <div class="counter"><strong data-count="5">0</strong><span>Years Experience</span></div>
+      </div>
+      <a href="booking.html" class="btn btn-primary">Start Your Project</a>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking" class="section section-alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Reserve Your Date</span>
+      <h2>Book an <em class="text-gradient">Appointment</em></h2>
+      <p>Tell us about your vision — we'll get back within 24 hours.</p>
+    </div>
+
+    <form id="bookingForm" class="booking-form glass reveal" novalidate>
+      <div class="row">
+        <label><span>Full Name</span><input type="text" name="name" required placeholder="Your name" /></label>
+        <label><span>Email</span><input type="email" name="email" required placeholder="you@example.com" /></label>
+      </div>
+      <div class="row">
+        <label><span>Phone Number</span><input type="tel" name="phone" required placeholder="+234 000 000 0000" /></label>
+        <label><span>Service Type</span>
+          <select name="service" required>
+            <option value="">Select a service</option>
+            <option>Wedding Photography</option>
+            <option>Studio Portraits</option>
+            <option>Fashion Shoots</option>
+            <option>Event Coverage</option>
+            <option>Product Photography</option>
+            <option>Videography</option>
+          </select>
+        </label>
+      </div>
+      <div class="row">
+        <label><span>Preferred Date</span><input type="date" name="date" required id="dateInput" /></label>
+        <label><span>Budget (optional)</span>
+          <select name="budget">
+            <option value="">Select range</option>
+            <option>$500 — $1,500</option>
+            <option>$1,500 — $5,000</option>
+            <option>$5,000+</option>
+          </select>
+        </label>
+      </div>
+      <label><span>Message</span><textarea name="message" rows="4" placeholder="Share a few details about your shoot..."></textarea></label>
+      <button type="submit" class="btn btn-primary btn-lg btn-block">
+        Confirm Booking
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Kind Words</span>
+      <h2>Loved by <em class="text-gradient">creatives</em> & couples</h2>
+    </div>
+
+    <div class="carousel reveal" id="carousel">
+      <div class="track" id="track">
+        <article class="t-card">
+          <p>"Snapora delivered photos beyond what we imagined. Every frame feels like a film still."</p>
+          <div class="t-author"><img src="https://i.pravatar.cc/100?img=47" alt=""><div><strong>Amelia & James</strong><span>Wedding · Tuscany</span></div></div>
+        </article>
+        <article class="t-card">
+          <p>"The team's eye for detail and lighting elevated our brand campaign massively."</p>
+          <div class="t-author"><img src="https://i.pravatar.cc/100?img=12" alt=""><div><strong>Marcus Lee</strong><span>Brand Director, Noma</span></div></div>
+        </article>
+        <article class="t-card">
+          <p>"Professional, calm, and incredibly creative. I'd book them again in a heartbeat."</p>
+          <div class="t-author"><img src="https://i.pravatar.cc/100?img=32" alt=""><div><strong>Sofia Reyes</strong><span>Editorial Model</span></div></div>
+        </article>
+        <article class="t-card">
+          <p>"Our event was massive — they captured every important moment with style."</p>
+          <div class="t-author"><img src="https://i.pravatar.cc/100?img=68" alt=""><div><strong>Daniel Park</strong><span>Event Producer</span></div></div>
+        </article>
+      </div>
+      <div class="c-controls">
+        <button class="c-btn" data-dir="-1" aria-label="Previous">‹</button>
+        <button class="c-btn" data-dir="1" aria-label="Next">›</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section id="instagram" class="section section-alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Follow the journey</span>
+      <h2>On <em class="text-gradient">Instagram</em></h2>
+      <p>@snapora_studios — daily inspiration from our lens.</p>
+    </div>
+    <div class="ig-grid reveal">
+      <a href="#" class="ig"><img src="assets/gallery-wedding-1.jpg" alt=""><span class="ig-overlay">@snapora.creations</span></a>
+      <a href="#" class="ig"><img src="assets/gallery-portrait-1.jpg" alt=""><span class="ig-overlay">@snapora.creations</span></a>
+      <a href="#" class="ig"><img src="assets/gallery-fashion-1.jpg" alt=""><span class="ig-overlay">@snapora.creations</span></a>
+      <a href="#" class="ig"><img src="assets/gallery-event-1.jpg" alt=""><span class="ig-overlay">@snapora.creations</span></a>
+      <a href="#" class="ig"><img src="assets/gallery-commercial-1.jpg" alt=""><span class="ig-overlay">@snapora.creations</span></a>
+      <a href="#" class="ig"><img src="assets/gallery-portrait-2.jpg" alt=""><span class="ig-overlay">@snapora.creations</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / FOOTER -->
+<footer id="contact" class="footer">
+  <div class="footer-glow"></div>
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html" class="logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="white" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+        </span>
+        <span class="logo-text light">Snapora <em>Creations</em></span>
+      </a>
+      <p class="muted">Cinematic photography & storytelling, crafted with care.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zM17.5 6.5h.01"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        <a href="#" aria-label="X"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M18 2h3l-7.5 8.6L22 22h-6.8l-5.3-6.9L3.7 22H1l8-9.2L1.5 2H8.5l4.8 6.4z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.33 29 29 0 00-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="booking.html">Booking</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html#weddings">Weddings</a></li>
+        <li><a href="services.html#portraits">Portraits</a></li>
+        <li><a href="services.html#fashion">Fashion</a></li>
+        <li><a href="services.html#videography">Videography</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul class="muted">
+        <li>snaporacreations@gmail.com</li>
+        <li>+234 905 834 2255</li>
+        <li>135, Aka Road, Uyo, Akwa Ibom State</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom container">
+    <span>© <span id="year"></span> Snapora Creations. All rights reserved.</span>
+    <span>Crafted with light & passion.</span>
+  </div>
+</footer>
+
+<!-- Success popup -->
+<div class="popup" id="popup" role="dialog" aria-hidden="true">
+  <div class="popup-card">
+    <div class="popup-check">
+      <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>
+    </div>
+    <h3>Booking Received!</h3>
+    <p>Thank you — we'll be in touch within 24 hours to confirm your session.</p>
+    <button class="btn btn-primary" id="popupClose">Close</button>
+  </div>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
+
